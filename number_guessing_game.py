@@ -29,7 +29,6 @@ def valid_guess(name, chance):
 
 def number_guessing_game(name):
     computer_guess = random.randint(1, 100)
-    print(computer_guess)
     choice = ["easy", "medium", "hard"]
     print(choice)
     option = valid_option(name)
